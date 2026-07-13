@@ -34,7 +34,8 @@ if (isset($_SESSION['pesan'])) {
                 <td><?= $data['id_user'] ?></td>
                 <td><?= $data['username'] ?></td>
                 <td><?= $data['password'] ?></td>
-                <td>delete | edit </td>
+                <td><a href="aksi_HapusUser.php?id=<?= $data['id_user'] ?>" onclick = "return confirm('Apakah Anda yakin menghapus data tersebut?')">delete </a>|
+                 <a href="editUser.php?id=<?= $data['id_user'] ?>">edit</a> </td>
             </tr>
         <?php } ?>
 

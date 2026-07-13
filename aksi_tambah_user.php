@@ -1,6 +1,6 @@
 <?php
 session_start();
-include('koneksi_db.php');
+include('koneksi.php');
 $id = $_POST['id_user'];
 $username = $_POST['username'];
 $password = $_POST['password'];
@@ -14,3 +14,4 @@ if (!$query) {
     $_SESSION['pesan'] = "Data Berhasil disimpan";
 }
 header("location: tampil_user.php");
+?>

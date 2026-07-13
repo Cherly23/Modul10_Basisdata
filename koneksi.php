@@ -1,9 +1,6 @@
 <?php
-// Koneksi ke SQL
-$cnn = mysqli_connect("localhost", "root", "");
-if (!$cnn) {
-    echo "Koneksi Gagal ";
-} else {
-    echo "Koneksi Berhasil ";
+$conn = mysqli_connect('localhost', 'root', '', 'Prak_web');
+if (!$conn) {
+    die("koneksi gagal" . mysqli_connect_error());
 }
 ?>
